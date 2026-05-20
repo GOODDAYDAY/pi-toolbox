@@ -1,0 +1,9 @@
+{
+  "name": "pi-better-exit-quit",
+  "version": "0.1.0",
+  "description": "Exit pi when user types exactly \"exit\" or \"quit\"",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./extension"]
+  }
+}
