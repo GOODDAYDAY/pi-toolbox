@@ -1,0 +1,9 @@
+{
+  "name": "pi-model-stats",
+  "version": "0.1.0",
+  "description": "Global token & cost statistics — track usage by session, directory, time range, and model",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./extension"]
+  }
+}
