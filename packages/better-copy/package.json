@@ -1,0 +1,10 @@
+{
+  "name": "pi-better-copy",
+  "version": "0.1.0",
+  "description": "pi better-copy — interactive line selector + smart formatting for clipboard",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./extension"],
+    "skills": ["./skill"]
+  }
+}
